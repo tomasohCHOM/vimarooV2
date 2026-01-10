@@ -1,1 +1,5 @@
-<h1>Vimaroo</h1>
+<script lang="ts">
+	import Editor from '$lib/components/Editor.svelte';
+</script>
+
+<Editor />
